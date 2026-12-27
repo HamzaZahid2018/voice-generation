@@ -219,3 +219,4 @@ Made with ❤️ using Streamlit & Deepgram API
 - 2026-12-22: README refreshed.
 - 2026-12-25: README refreshed.
 - 2026-12-27: README refreshed.
+- 2026-12-27: evening docs refresh.
