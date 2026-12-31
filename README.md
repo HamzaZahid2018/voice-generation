@@ -222,3 +222,4 @@ Made with ❤️ using Streamlit & Deepgram API
 - 2026-12-27: evening docs refresh.
 - 2026-12-28: README refreshed.
 - 2026-12-30: README refreshed.
+- 2026-12-31: README refreshed.
